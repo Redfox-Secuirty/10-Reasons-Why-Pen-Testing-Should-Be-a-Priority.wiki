@@ -36,7 +36,7 @@ Despite its many benefits, there are some common misconceptions about pen testin
 
 3. Pen testing disrupts our operations. Pen testing is a controlled and planned exercise that is designed to minimize disruptions to normal operations. It is conducted in a controlled environment and can be scheduled at a time that minimizes impact on day-to-day activities. 
 
-10 Reasons Why Pen Testing should be a Priority for Every Organization
+## **10 Reasons Why Pen Testing should be a Priority for Every Organization**
  
 **1. Staying ahead of hackers:** Pen testing helps organizations identify vulnerabilities before malicious actors can exploit them, allowing them to stay one step ahead of potential cyber-attacks.
  
